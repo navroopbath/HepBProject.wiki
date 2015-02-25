@@ -1,6 +1,9 @@
 Initial client-meeting video:
 https://www.youtube.com/watch?v=S3H_EkHpwKE&feature=youtu.be
 
+Pivotal tracker link:
+https://www.pivotaltracker.com/n/projects/1282904
+
 # Initial user stories:
 ## Feature: Sign up as Volunteer
 As a new volunteer
