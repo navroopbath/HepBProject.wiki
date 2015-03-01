@@ -4,6 +4,11 @@ https://www.youtube.com/watch?v=S3H_EkHpwKE&feature=youtu.be
 Pivotal tracker link:
 https://www.pivotaltracker.com/n/projects/1282904
 
+# LoFi Mockups
+![](https://github.com/navroopsingh/HepBProject/blob/master/lo-fi-mockups/1.png)
+![](https://github.com/navroopsingh/HepBProject/blob/master/lo-fi-mockups/2.png)
+![](https://github.com/navroopsingh/HepBProject/blob/master/lo-fi-mockups/3.png)
+
 # Initial user stories:
 ## Feature: Sign up as Volunteer
 As a new volunteer
